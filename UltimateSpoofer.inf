@@ -1,0 +1,42 @@
+[Version]
+Signature="$WINDOWS NT$"
+Class=System
+ClassGuid={4d36e97d-e325-11ce-bfc1-08002be10318}
+Provider=UltimateSpoofer
+DriverVer = 11/06/2025,19.15.52.36
+CatalogFile=UltimateSpoofer.cat
+
+[Manufacturer]
+%Manufacturer%=Standard,NTamd64
+
+[Standard.NTamd64]
+%Device%=Install,Root\UltimateSpoofer
+
+[Install]
+CopyFiles=Driver.Files
+
+[Install.Services]
+AddService=UltimateSpoofer,,DriverService
+
+[DriverService]
+ServiceType=1
+StartType=3
+ErrorControl=1
+ServiceBinary=%12%\UltimateSpoofer.sys
+
+[Driver.Files]
+UltimateSpoofer.sys
+
+[DestinationDirs]
+DefaultDestDir=12
+
+[SourceDisksNames]
+1=%Disk%
+
+[SourceDisksFiles]
+UltimateSpoofer.sys=1
+
+[Strings]
+Manufacturer="UltimateSpoofer"
+Device="Ultimate HWID Spoofer Driver"
+Disk="Ultimate Spoofer Installation Disk"
